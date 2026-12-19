@@ -1,5 +1,9 @@
 # dsa-practice
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+LeetCode DSA Practice
+
+A collection of my LeetCode solutions, maintained to track my problem-solving journey and revisit concepts.
+
+Solutions are automatically synced using LeetHub v2.
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
