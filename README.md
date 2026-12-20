@@ -11,6 +11,7 @@ Solutions are automatically synced using LeetHub v2.
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nsharini127/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/nsharini127/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2301-match-substring-after-replacement](https://github.com/nsharini127/dsa-practice/tree/master/2301-match-substring-after-replacement) |
 ## Two Pointers
 |  |
@@ -29,4 +30,12 @@ Solutions are automatically synced using LeetHub v2.
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/nsharini127/dsa-practice/tree/master/2301-match-substring-after-replacement) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/nsharini127/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/nsharini127/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
