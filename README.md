@@ -21,6 +21,7 @@ Solutions are automatically synced using LeetHub v2.
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nsharini127/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/nsharini127/dsa-practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2301-match-substring-after-replacement](https://github.com/nsharini127/dsa-practice/tree/master/2301-match-substring-after-replacement) |
 ## Hash Table
 |  |
@@ -38,4 +39,8 @@ Solutions are automatically synced using LeetHub v2.
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/nsharini127/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/nsharini127/dsa-practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 <!---LeetCode Topics End-->
