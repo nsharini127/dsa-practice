@@ -4,12 +4,15 @@ public:
         int score = 0;
         int m = chars.size();
         int n = word.size();
-        for(int i = 0 ; i<m; i++){
-            int l = 0;
-            int j = 0;
-            while(j<n && l<limits[i]){
-                if(word[j]==chars[i]) {l++; score++;}
-                j++;
+        unordered_map<char, int> ht(m);
+        for(int j = 0; j<m; j++){
+            ht[chars[j]] = j;
+        }
+        for(int i = 0; i<n; i++){
+            auto it = ht.find(word[i]);
+            if(it!= ht.end() && limits[it->second]>0){
+                limits[ht[word[i]]]--;
+                score++;
             }
         }
         return score;
