@@ -11,6 +11,7 @@ Solutions are automatically synced using LeetHub v2.
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nsharini127/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nsharini127/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/nsharini127/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2301-match-substring-after-replacement](https://github.com/nsharini127/dsa-practice/tree/master/2301-match-substring-after-replacement) |
 ## Two Pointers
@@ -21,12 +22,14 @@ Solutions are automatically synced using LeetHub v2.
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/nsharini127/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nsharini127/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/nsharini127/dsa-practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2301-match-substring-after-replacement](https://github.com/nsharini127/dsa-practice/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nsharini127/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nsharini127/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/nsharini127/dsa-practice/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nsharini127/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String Matching
@@ -56,6 +59,7 @@ Solutions are automatically synced using LeetHub v2.
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/nsharini127/dsa-practice/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/nsharini127/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
