@@ -69,4 +69,12 @@ Solutions are automatically synced using LeetHub v2.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/nsharini127/dsa-practice/tree/master/0319-bulb-switcher) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/nsharini127/dsa-practice/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/nsharini127/dsa-practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
